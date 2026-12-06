@@ -1,9 +1,9 @@
 {
   "status": {
-    "last_update": "2026-12-04T00:22:50+00:00",
-    "last_update_ts": 1796343770,
+    "last_update": "2026-12-06T21:11:34+00:00",
+    "last_update_ts": 1796591494,
     "base_url": "https://raw.githubusercontent.com/ladyisatis/one-pace-metadata/refs/heads/v2",
-    "version": 311
+    "version": 312
   },
   "tvshow": {
     "en": {
@@ -2050,7 +2050,7 @@
         "title": "Fishman Island",
         "originaltitle": "",
         "shortcode": "FI",
-        "mkvcode": "fi",
+        "mkvcode": "fmi",
         "description": "The path the to the New World takes the Straw Hats thousands of leagues under the sea to the underwater Fishman Island. However, the island's dark past is reaching a breaking point, and Luffy and his crew are caught in the middle of the conflict.",
         "episodes": [
           {
