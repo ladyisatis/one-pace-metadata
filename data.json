@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-12T07:26:12+00:00",
-  "last_update_ts": 1797060372,
+  "last_update": "2026-12-20T23:10:07+00:00",
+  "last_update_ts": 1797808207,
   "base_url": "https://raw.githubusercontent.com/ladyisatis/one-pace-metadata/refs/heads/v2",
   "tvshow": {
     "title": "One Piece",
@@ -4427,6 +4427,20 @@
         "blake2": ""
       }
     },
+    "8CDE785C": {
+      "arc": 36,
+      "episode": 23,
+      "title": "Ginny",
+      "originaltitle": "",
+      "description": "Kuma lived with Ginny in his old village until the injustices of the world pushed them to join Iva and Dragon as revolutionaries. However, when tragedy befell Ginny, Kuma found a new purpose in life in the newborn she left behind.",
+      "chapters": "1097-1098",
+      "episodes": "1131-1132",
+      "released": "2026-12-20",
+      "hashes": {
+        "crc32": "8CDE785C",
+        "blake2": ""
+      }
+    },
     "90015E67": {
       "arc": 30,
       "episode": 1,
@@ -4886,6 +4900,20 @@
       "released": "2026-02-21",
       "hashes": {
         "crc32": "A0FCAB46",
+        "blake2": ""
+      }
+    },
+    "A2AF36C9": {
+      "arc": 36,
+      "episode": 23,
+      "title": "Ginny",
+      "originaltitle": "",
+      "description": "Kuma lived with Ginny in his old village until the injustices of the world pushed them to join Iva and Dragon as revolutionaries. However, when tragedy befell Ginny, Kuma found a new purpose in life in the newborn she left behind.",
+      "chapters": "1097-1098",
+      "episodes": "1131-1132",
+      "released": "2026-12-20",
+      "hashes": {
+        "crc32": "A2AF36C9",
         "blake2": ""
       }
     },

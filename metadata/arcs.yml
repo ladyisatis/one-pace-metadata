@@ -2343,6 +2343,9 @@ en:
   - episode: '22'
     standard: 958F4943
     extended: ''
+  - episode: '23'
+    standard: A2AF36C9
+    extended: 8CDE785C
   info:
     status: Work In Progress
     manga_chapters: 1058 - 1125

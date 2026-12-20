@@ -1,0 +1,19 @@
+arc: 36
+episode: 23
+
+manga_chapters: 1097-1098
+anime_episodes: 1131-1132
+released: 2026-12-20 21:55:58
+duration: 0
+extended: false
+
+hashes:
+  crc32: A2AF36C9
+  blake2s: ''
+
+file:
+  id: 2199677
+  name: '[One Pace][1097-1098] Egghead 23 [1080p][A2AF36C9].mkv'
+  size: 1.1 GiB
+  hash: a2e2347b3722faa442ddf4bfe673ae253b338966
+  index: 0
