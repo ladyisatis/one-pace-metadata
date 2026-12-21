@@ -1,8 +1,8 @@
 status:
-  last_update: '2026-12-20T23:10:07+00:00'
-  last_update_ts: 1797808207
+  last_update: '2026-12-21T21:30:30+00:00'
+  last_update_ts: 1797888630
   base_url: https://raw.githubusercontent.com/ladyisatis/one-pace-metadata/refs/heads/v2
-  version: 315
+  version: 316
 tvshow:
   en:
     title: One Piece
@@ -2392,11 +2392,11 @@ arcs:
       manga_chapters: 1058 - 1125
       num_of_chapters: 68
       anime_episodes: 1086 - 1155
-      episodes_adapted: 45
+      episodes_adapted: 47
       filler_episodes: ''
-      num_of_pace_eps: 22
-      piece_minutes: 945
-      pace_minutes: 594
+      num_of_pace_eps: 23
+      piece_minutes: 987
+      pace_minutes: 626
       audio_languages: JA, EN
       sub_languages: ''
       pixeldrain_only: ''
