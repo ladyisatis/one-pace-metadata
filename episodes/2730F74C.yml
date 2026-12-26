@@ -1,0 +1,19 @@
+arc: 29
+episode: 4
+
+manga_chapters: 609-610
+anime_episodes: 528-529
+released: 2026-12-26 00:02:29
+duration: 0
+extended: false
+
+hashes:
+  crc32: 2730F74C
+  blake2s: ''
+
+file:
+  id: 2201145
+  name: '[One Pace][609-610] Fishman Island 04 [1080p][2730F74C].mkv'
+  size: 1.1 GiB
+  hash: f9992cb5d3f6aa133908cce5efb20e8d3004e369
+  index: 0
